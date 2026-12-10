@@ -16,6 +16,7 @@ Plan4Planet's first gathering. The symposium ran November 5 to 7, 2026 at the We
   <ul class="cta-links" aria-label="Symposium links">
     <li><a href="{{ '/speakers/' | relative_url }}"><i class="fa-solid fa-microphone" aria-hidden="true"></i> Invited speakers</a></li>
     <li><a href="{{ '/papers/' | relative_url }}"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Accepted papers</a></li>
+    <li><a href="{{ '/attending/' | relative_url }}"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Attending: venue, travel and food</a></li>
     <li><a href="https://aaai.org/conference/fall-symposia/2026-fall-symposium-series-2/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> The AAAI Fall Symposium Series</a></li>
     <!-- Student travel grant, closed Sept. 25. Uncomment if a new round opens.
     <li><a href="https://aaaiforms.wufoo.com/forms/qv8tec00y333xd/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Student travel grant</a></li>

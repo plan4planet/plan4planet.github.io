@@ -39,6 +39,19 @@
     }
   }
 
+  // Sections that moved to another page: an old link (e.g. /#call-for-participation in past emails) goes to the new home.
+  const movedSections = {
+    "call-for-participation": "{{ '/symposium/' | relative_url }}#call-for-participation",
+    "the-symposium": "{{ '/symposium/' | relative_url }}"
+  };
+  function followMovedSection() {
+    const id = window.location.hash.slice(1);
+    if (movedSections[id] && !document.getElementById(id)) {
+      window.location.replace(movedSections[id]);
+    }
+  }
+
+  followMovedSection();
   expandHashTarget();
-  window.addEventListener("hashchange", expandHashTarget);
+  window.addEventListener("hashchange", function () { followMovedSection(); expandHashTarget(); });
 </script>
