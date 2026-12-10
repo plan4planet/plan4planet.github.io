@@ -106,6 +106,10 @@ Research on these foundational challenges is a long-term effort, so we measure s
 
 ## Steering Committee
 {% include committee-roster.html %}
+{% assign contact = site.data.channels | where: "short", "Email" | first %}
+<ul class="cta-links committee-contact">
+  <li><a href="{{ contact.url }}"><i class="{{ contact.icon }}" aria-hidden="true"></i> {{ contact.name }}</a></li>
+</ul>
 
 ## Thanks to our Sponsors
 <div class="sponsor-logos">

@@ -72,6 +72,11 @@
   cursor: default;
 }
 
+// The no-Google-account line for the mailing list, under the row of links.
+.cta-fallback {
+  margin-top: 12px;
+}
+
 @media screen and (max-width: 640px) {
   .cta-links {
     flex-direction: column;

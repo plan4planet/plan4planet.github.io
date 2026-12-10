@@ -1,6 +1,6 @@
 {%- comment -%}
 Connect section, from _data/channels.yml. Primary channels are buttons (with an optional note); the others are plain
-links, the same treatment as the footer. A pending channel shows greyed out with "coming soon".
+links, the same treatment as the footer. Entries with connect: false are left out here. A pending channel shows greyed out with "coming soon".
 {%- endcomment -%}
 <div class="cta">
   {%- for c in site.data.channels %}{% if c.primary %}
@@ -18,7 +18,7 @@ links, the same treatment as the footer. A pending channel shows greyed out with
   </div>
   {%- endif %}{% endfor %}
   <ul class="cta-links" aria-label="Other ways to reach us">
-    {%- for c in site.data.channels %}{% unless c.primary %}
+    {%- for c in site.data.channels %}{% unless c.primary or c.connect == false %}
     <li>
       {%- if c.pending %}
       <span class="is-pending" title="Coming soon"><i class="{{ c.icon }}" aria-hidden="true"></i> {{ c.name }}</span>
@@ -28,4 +28,7 @@ links, the same treatment as the footer. A pending channel shows greyed out with
     </li>
     {%- endunless %}{% endfor %}
   </ul>
+  {%- for c in site.data.channels %}{% if c.fallback_email and c.primary != true and c.connect != false %}
+  <p class="cta-note cta-fallback">No Google account? Send a blank email to <a href="mailto:{{ c.fallback_email }}">{{ c.fallback_email }}</a> to join the {{ c.short | downcase }}.</p>
+  {%- endif %}{% endfor %}
 </div>
