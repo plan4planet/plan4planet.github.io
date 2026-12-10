@@ -1,6 +1,6 @@
 ---
 layout: home
-description: "Verifiable climate decisions, not hallucinated ones. Without a data center's energy footprint. AI planning researchers and climate experts, tackling the decisions a changing climate demands."
+description: "Plans you can check. Decisions you can trust. For a planet that can't wait. A community of AI planning researchers and climate experts, tackling the decisions a changing climate demands."
 ---
 
 <header class="hero">
@@ -11,8 +11,8 @@ description: "Verifiable climate decisions, not hallucinated ones. Without a dat
   <div class="hero-text">
     <p class="hero-deck">A community of AI planning researchers and climate experts, tackling the decisions a changing climate demands.</p>
     <p class="hero-pitch">
-      <span>Verifiable plans, not hallucinated ones.</span>
-      <span>No data center required.</span>
+      <span>Plans you can check. Decisions you can trust.</span>
+      <span>For a planet that can't wait.</span>
     </p>
     <div class="hero-actions">
       {% assign join = site.data.channels | where: "primary", true | first %}<a class="btn btn-brand" href="{{ join.url }}" target="_blank" rel="noopener noreferrer"><i class="{{ join.icon }}" aria-hidden="true"></i> {{ join.name }}</a>
