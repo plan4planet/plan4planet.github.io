@@ -46,8 +46,7 @@
   max-width: 60ch;
 }
 
-// The two selling points, their own row under the brand lockup so they stay on
-// one line and the AAAI block keeps its place at the right of the row above.
+// The two selling points, their own row under the brand lockup.
 .footer-pitch {
   margin: 0 0 20px;
   font-size: 0.9rem;
@@ -81,30 +80,9 @@
   cursor: default;
 }
 
-// The symposium series this event belongs to, at the right end of the brand row;
-// it wraps below the brand on narrow screens.
-.footer-series {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  margin-left: auto;
-  color: var(--color-ink-soft);
-  text-decoration: none;
-}
-
-.footer-series img {
-  display: block;
-  height: 64px;
-  width: auto;
-}
-
 @media screen and (max-width: 640px) {
   .footer-brand {
     align-items: flex-start;
-  }
-
-  .footer-series {
-    margin-left: 0;
   }
 
   // Links wrap in rows, as on wider screens, with room between rows for thumbs.
