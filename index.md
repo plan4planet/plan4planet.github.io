@@ -15,7 +15,7 @@ description: "Verifiable climate decisions, not hallucinated ones. Without a dat
       <span>No data center required.</span>
     </p>
     <div class="hero-actions">
-      <a class="btn btn-brand" href="#connect"><i class="fa-solid fa-people-group" aria-hidden="true"></i> Join the community</a>
+      {% assign join = site.data.channels | where: "primary", true | first %}<a class="btn btn-brand" href="{{ join.url }}" target="_blank" rel="noopener noreferrer"><i class="{{ join.icon }}" aria-hidden="true"></i> {{ join.name }}</a>
       <a class="hero-link" href="{{ '/schedule/' | relative_url }}">Meet the community</a>
     </div>
   </div>
