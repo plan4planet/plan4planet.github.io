@@ -1,3 +1,5 @@
+- name: "Symposium"
+  link: "/symposium/"
 - name: "Speakers"
   link: "/speakers/"
 - name: "Papers"
