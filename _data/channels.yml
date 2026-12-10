@@ -1,7 +1,16 @@
 # Ways to reach or follow Plan4Planet. Drives the Connect section on the home page and the footer links.
 # icon: a Font Awesome class. pending: true shows the entry greyed out with "coming soon" until url is set.
-# primary: true makes the entry the one button in the Connect section; the rest show as plain links.
+# primary: true makes the entry a button in the Connect section (in file order); the rest show as plain links.
+# note: a short line shown beside a primary button.
 # fallback_email: for the mailing list, the subscribe address for people without a Google account.
+# The Connect form. Approval (steering group) shares the members-only Community Directory and sends the
+# welcome email with the Slack invite, so the Slack link itself never goes on the public site.
+- name: "Join the community"
+  short: "Join"
+  url: "https://forms.gle/abdCGNSk6C4oQF758"
+  icon: "fa-solid fa-people-group"
+  primary: true
+  note: "One short form. Once the steering group approves it, you'll get our members-only directory and an invite to our Slack."
 - name: "Email the organizers"
   short: "Email"
   url: "mailto:info@plan4planet.org"
