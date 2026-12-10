@@ -187,7 +187,7 @@ The National Science Foundation has a Travel Grant for USA-based Students attend
 ## Connect
 {% include channel-buttons.html %}
 
-## Organizing Committee
+## Steering Committee
 {% include committee-roster.html %}
 
 ## Thanks to our Sponsors

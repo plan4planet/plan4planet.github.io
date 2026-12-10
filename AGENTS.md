@@ -21,7 +21,7 @@ The website for Plan4Planet (plan4planet.org), a community at the intersection o
 | Section pages (speakers, papers, schedule) | `pages/*.md` |
 | Top menu | `_data/navigation.yml` |
 | Contact and social channels (Connect section and footer) | `_data/channels.yml` |
-| Organizing committee | `_data/committee.yml` |
+| Steering committee | `_data/committee.yml` |
 | Sponsors | `_data/supporters.yml` |
 | Colours, fonts, radii, shadows | `_sass/_tokens.scss` |
 | Styles for one part of the site | `_sass/components/_*.scss`, one partial per component |

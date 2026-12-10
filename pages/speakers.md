@@ -91,7 +91,7 @@ description: "Invited speakers at the AAAI Fall Symposium on Planning for a Bett
       <div>
         <h3>Alice Lépissier</h3>
         <p class="speaker-affiliation">Green Finance AI</p>
-        <p class="speaker-title">Founder; Organizing Committee, Plan4Planet</p>
+        <p class="speaker-title">Founder; Steering Committee, Plan4Planet</p>
       </div>
     </header>
     <div class="speaker-body">

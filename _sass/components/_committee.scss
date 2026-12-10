@@ -1,4 +1,4 @@
-// Organizing committee roster: two columns of photo (or initials), linked name, affiliation.
+// Steering committee roster: two columns of photo (or initials), linked name, affiliation.
 .roster {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

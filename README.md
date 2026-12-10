@@ -13,7 +13,7 @@ Using an AI coding agent (Claude Code, Codex, Copilot, Cursor, and the like) to 
 |---|---|
 | Home page (hero, announcement, intro, goals, call for participation, attend) | `index.md` |
 | Connect channels (home page and footer) | `_data/channels.yml` |
-| Organizing committee | `_data/committee.yml` |
+| Steering committee | `_data/committee.yml` |
 | Sponsors (home page) | `_data/supporters.yml` |
 | Confirmed speakers | `pages/speakers.md` |
 | Accepted papers | `pages/papers.md` |
